@@ -19,11 +19,11 @@ Here is a copy of my [CV](https://drive.google.com/file/d/1QAnjKtOeVYARGnoyFWeTq
 
 Preprints and Publications:
 ---
-* Half-space KPZ equation in the bulk. (With Sayan Das and Jimmy He) [arxiv](https://arxiv.org/pdf/2612.22858.pdf)
+* Half-space KPZ equation in the bulk. (With [Sayan Das](https://sayan-pq.github.io/) and [Jimmy He](https://he-jimmy.github.io/)) [arxiv](https://arxiv.org/pdf/2612.22858.pdf)
   
-* Time-dependent averages of a critical long-range stochastic heat equation. (with Sefika Kuzgun) [arxiv](https://arxiv.org/pdf/2411.09058.pdf) (To appear in Bernoulli)
+* Time-dependent averages of a critical long-range stochastic heat equation. (with [Sefika Kuzgun](https://sefikakuzgun.github.io/)) [arxiv](https://arxiv.org/pdf/2411.09058.pdf) (To appear in Bernoulli)
 
-* Fluctuation exponents of the half-space KPZ at stationarity. (with Yu Gu) <b>Journal of Functional Analysis, 290, 7 (2026).</b> [arxiv](https://arxiv.org/pdf/2410.01653.pdf), [journal](https://www.sciencedirect.com/science/article/pii/S0022123625004975)
+* Fluctuation exponents of the half-space KPZ at stationarity. (with [Yu Gu](https://www.math.umd.edu/~ygu7/)) <b>Journal of Functional Analysis, 290, 7 (2026).</b> [arxiv](https://arxiv.org/pdf/2410.01653.pdf), [journal](https://www.sciencedirect.com/science/article/pii/S0022123625004975)
   
 * Mesoscopic averaging of the two-dimensional KPZ equation. <b>J Stat Phys, 191, 6 (2024).</b> [arxiv](https://arxiv.org/pdf/2302.06689v3.pdf), [journal](https://link.springer.com/article/10.1007/s10955-023-03222-3) 
    
