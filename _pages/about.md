@@ -18,6 +18,10 @@ Here is a copy of my [CV](https://drive.google.com/file/d/1QAnjKtOeVYARGnoyFWeTq
 
 Preprints and Publications:
 ---
+* Half-space KPZ equation in the bulk. (With Sayan Das, Jimmy He)
+  
+  [arxiv](https://arxiv.org/pdf/2612.22858.pdf)
+  
 * Time-dependent averages of a critical long-range stochastic heat equation. (with Sefika Kuzgun)
   
   [arxiv](https://arxiv.org/pdf/2411.09058.pdf) (To appear in Bernoulli)
